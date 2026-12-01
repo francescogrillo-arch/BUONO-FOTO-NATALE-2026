@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promozione Danza - Lezioni Gratuite</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: white;
+            max-width: 600px;
+            width: 90%;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #e91e63; /* Rosa acceso tipico della danza */
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #d81b60;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #e91e63;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.2s, background-color 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+        .btn:hover {
+            background-color: #c2185b;
+            transform: scale(1.05);
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🩰 Prova la Danza!</h1>
+    
+    <p>Sei sempre stato/a affascinato/a dal mondo della danza? Ora è il momento giusto per iniziare.</p>
+    
+    <p>Offriamo una <span class="highlight">LEZIONE DI PROVA GRATUITA</span> per tutti i nuovi iscritti delle scuole partner.</p>
+    
+    <p>Nessun impegno richiesto. Solo divertimento, movimento e scoperta del proprio stile.</p>
+    
+    <!-- Sostituisci questo link con il tuo numero di WhatsApp o modulo di contatto -->
+    <a href="#" class="btn" onclick="alert('Contatta la scuola per prenotare!'); return false;">Prenota Ora</a>
+    
+    <footer>
+        &copy; 2026 Promozione Danza Italia. Tutti i diritti riservati.
+    </footer>
+</div>
+
+<script>
+    // Esempio semplice: se vuoi collegarlo a WhatsApp, decommenta le righe sottostanti 
+    // e inserisci il tuo numero al posto di "NUMERO_TUO".
+    /*
+    document.querySelector('.btn').addEventListener('click', function(e) {
+        e.preventDefault();
+        const phoneNumber = "391234567890"; // Formato internazionale senza +
+        const message = encodeURIComponent("Ciao! Vorrei prenotare la lezione gratuita.");
+        window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
+    });
+    */
+</script>
+
+</body>
+</html>
